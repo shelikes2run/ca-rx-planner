@@ -5,7 +5,7 @@
   "source_url": "https://ssl.arb.ca.gov/pfirs/index.php?submit=Map+Page",
   "date_begin": "2026-11-27",
   "date_end": "2026-12-05",
-  "count": 83,
+  "count": 84,
   "note": "Planned and approved ignitions as published by PFIRS. Status can change through the day; confirm in PFIRS."
  },
  "features": [
@@ -372,9 +372,9 @@
     "burn_type": "Unknown",
     "acres": 100.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-11-28T11:59:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-11-28T20:45:00-08:00"
    }
   },
   {
@@ -398,6 +398,29 @@
     "status": "Approved",
     "planned_on": "2026-11-23T09:23:00-08:00",
     "approved_on": "2026-11-25T21:32:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.933551,
+     38.33046
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193030417",
+    "name": "Brickyard",
+    "burn_date": "2026-11-29",
+    "agency": "CAL FIRE",
+    "agency_group": "CAL FIRE",
+    "burn_type": "Machine Pile",
+    "acres": 169.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-11-28T17:00:00-08:00",
+    "approved_on": null
    }
   },
   {
