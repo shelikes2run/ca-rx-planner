@@ -3,173 +3,12 @@
  "metadata": {
   "source": "CARB PFIRS public map page",
   "source_url": "https://ssl.arb.ca.gov/pfirs/index.php?submit=Map+Page",
-  "date_begin": "2026-11-27",
-  "date_end": "2026-12-05",
-  "count": 84,
+  "date_begin": "2026-11-28",
+  "date_end": "2026-12-06",
+  "count": 78,
   "note": "Planned and approved ignitions as published by PFIRS. Status can change through the day; confirm in PFIRS."
  },
  "features": [
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -122.246791,
-     40.35162
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193026420",
-    "name": "A-Pile",
-    "burn_date": "2026-11-27",
-    "agency": "CAL FIRE",
-    "agency_group": "CAL FIRE",
-    "burn_type": "Hand Pile",
-    "acres": 2.0,
-    "piles": null,
-    "status": "Approved",
-    "planned_on": "2026-11-23T09:23:00-08:00",
-    "approved_on": "2026-11-25T16:58:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -121.585093,
-     39.853818
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193028705",
-    "name": "Air Curtain Piles",
-    "burn_date": "2026-11-27",
-    "agency": "CAL FIRE",
-    "agency_group": "CAL FIRE",
-    "burn_type": "Machine Pile",
-    "acres": 0.2,
-    "piles": null,
-    "status": "Approved",
-    "planned_on": "2026-11-24T09:53:00-08:00",
-    "approved_on": "2026-11-26T07:49:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -122.235473,
-     40.185756
-    ]
-   },
-   "properties": {
-    "pfirs_id": "192982741",
-    "name": "Dog Island Park/ Samuel Ayes-Fuels Reduction Project",
-    "burn_date": "2026-11-27",
-    "agency": "Red Bluff Fire Department",
-    "agency_group": "Local Fire",
-    "burn_type": "Underburn",
-    "acres": 14.95,
-    "piles": null,
-    "status": "Approved",
-    "planned_on": "2026-10-27T09:24:00-07:00",
-    "approved_on": "2026-11-25T16:59:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -123.415421,
-     41.876796
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193030128",
-    "name": "East Fork Indian Creek Harrison",
-    "burn_date": "2026-11-27",
-    "agency": "Mid Klamath Watershed Council",
-    "agency_group": "Private",
-    "burn_type": "Hand Pile",
-    "acres": 3.0,
-    "piles": null,
-    "status": "Approved",
-    "planned_on": "2026-11-26T22:21:00-08:00",
-    "approved_on": "2026-11-27T19:03:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -121.585093,
-     39.853818
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193028709",
-    "name": "Hand Piles",
-    "burn_date": "2026-11-27",
-    "agency": "CAL FIRE",
-    "agency_group": "CAL FIRE",
-    "burn_type": "Hand Pile",
-    "acres": 0.5,
-    "piles": null,
-    "status": "Approved",
-    "planned_on": "2026-11-24T09:53:00-08:00",
-    "approved_on": "2026-11-26T07:50:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -122.24223,
-     40.17132
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193023845",
-    "name": "RB City FD-Brickyard Creek, Fuels Reduction Project",
-    "burn_date": "2026-11-27",
-    "agency": "Red Bluff Fire Department",
-    "agency_group": "Local Fire",
-    "burn_type": "Hand Pile",
-    "acres": 5.87,
-    "piles": null,
-    "status": "Approved",
-    "planned_on": "2026-11-19T09:43:00-08:00",
-    "approved_on": "2026-11-25T21:28:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -122.676807,
-     38.811471
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193028649",
-    "name": "Rd 500",
-    "burn_date": "2026-11-27",
-    "agency": "CAL FIRE",
-    "agency_group": "CAL FIRE",
-    "burn_type": "Hand Pile",
-    "acres": 0.25,
-    "piles": null,
-    "status": "Completed",
-    "planned_on": "2026-11-24T08:58:00-08:00",
-    "approved_on": "2026-11-24T20:09:00-08:00"
-   }
-  },
   {
    "type": "Feature",
    "geometry": {
@@ -602,9 +441,9 @@
     "burn_type": "Hand Pile",
     "acres": 1.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-11-23T16:17:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-11-29T07:58:00-08:00"
    }
   },
   {
@@ -878,9 +717,9 @@
     "burn_type": "Hand Pile",
     "acres": 1.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-11-23T16:47:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-11-29T07:57:00-08:00"
    }
   },
   {
@@ -927,6 +766,29 @@
     "status": "Approved",
     "planned_on": "2026-11-24T12:44:00-08:00",
     "approved_on": "2026-11-26T23:22:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.519645,
+     38.762656
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193030443",
+    "name": "Pacific Compound Piles FY27",
+    "burn_date": "2026-11-30",
+    "agency": "US Forest Service",
+    "agency_group": "USFS",
+    "burn_type": "Hand Pile",
+    "acres": 25.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-11-29T08:32:00-08:00",
+    "approved_on": null
    }
   },
   {
