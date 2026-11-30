@@ -5,7 +5,7 @@
   "source_url": "https://ssl.arb.ca.gov/pfirs/index.php?submit=Map+Page",
   "date_begin": "2026-11-28",
   "date_end": "2026-12-06",
-  "count": 78,
+  "count": 85,
   "note": "Planned and approved ignitions as published by PFIRS. Status can change through the day; confirm in PFIRS."
  },
  "features": [
@@ -301,9 +301,9 @@
     "agency": "CAL FIRE",
     "agency_group": "CAL FIRE",
     "burn_type": "Hand Pile",
-    "acres": 1.0,
+    "acres": 0.5,
     "piles": null,
-    "status": "Approved",
+    "status": "Patrol",
     "planned_on": "2026-11-27T08:47:00-08:00",
     "approved_on": "2026-11-28T11:29:00-08:00"
    }
@@ -347,11 +347,34 @@
     "agency": "US Forest Service",
     "agency_group": "USFS",
     "burn_type": "Underburn",
-    "acres": 25.0,
+    "acres": 15.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Patrol",
     "planned_on": "2026-11-28T15:03:00-08:00",
     "approved_on": "2026-11-28T15:11:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.993121,
+     35.991761
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193030542",
+    "name": "2026-2026",
+    "burn_date": "2026-11-30",
+    "agency": "Private Landowner",
+    "agency_group": "Private",
+    "burn_type": "Hand Pile",
+    "acres": 15.0,
+    "piles": null,
+    "status": "Approved",
+    "planned_on": "2026-11-29T14:16:00-08:00",
+    "approved_on": "2026-11-29T14:16:00-08:00"
    }
   },
   {
@@ -398,6 +421,52 @@
     "status": "Approved",
     "planned_on": "2026-11-23T09:23:00-08:00",
     "approved_on": "2026-11-25T21:35:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -116.62719,
+     32.85831
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193030556",
+    "name": "Admin Sites",
+    "burn_date": "2026-11-30",
+    "agency": "US Forest Service",
+    "agency_group": "USFS",
+    "burn_type": "Hand Pile",
+    "acres": 10.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-11-29T15:34:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -116.739564,
+     33.77797
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193030493",
+    "name": "Alatti",
+    "burn_date": "2026-11-30",
+    "agency": "CAL FIRE",
+    "agency_group": "CAL FIRE",
+    "burn_type": "Hand Pile",
+    "acres": 10.0,
+    "piles": null,
+    "status": "Approved",
+    "planned_on": "2026-11-29T11:04:00-08:00",
+    "approved_on": "2026-11-29T12:00:00-08:00"
    }
   },
   {
@@ -497,6 +566,29 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -121.4005,
+     40.6391
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193030482",
+    "name": "Dixie Piles",
+    "burn_date": "2026-11-30",
+    "agency": "US Forest Service",
+    "agency_group": "USFS",
+    "burn_type": "Machine Pile",
+    "acres": 163.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-11-29T10:03:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -122.235473,
      40.185756
     ]
@@ -533,9 +625,9 @@
     "burn_type": "Hand Pile",
     "acres": 1.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-11-27T08:47:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-11-29T11:50:00-08:00"
    }
   },
   {
@@ -558,6 +650,29 @@
     "piles": null,
     "status": "Pre-Planned",
     "planned_on": "2026-11-28T11:53:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -116.429,
+     32.87
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193030553",
+    "name": "Laguna Place Unit 13/65",
+    "burn_date": "2026-11-30",
+    "agency": "US Forest Service",
+    "agency_group": "USFS",
+    "burn_type": "Hand Pile",
+    "acres": 40.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-11-29T15:32:00-08:00",
     "approved_on": null
    }
   },
@@ -834,6 +949,52 @@
     "piles": null,
     "status": "Pre-Planned",
     "planned_on": "2026-11-28T09:25:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -117.542067,
+     33.773713
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193030563",
+    "name": "SAWPA Unit #130 Broadcast",
+    "burn_date": "2026-11-30",
+    "agency": "US Forest Service",
+    "agency_group": "USFS",
+    "burn_type": "Underburn",
+    "acres": 83.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-11-29T16:10:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.1203,
+     39.0558
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193030500",
+    "name": "Sugar Pine Pt Hand Piles",
+    "burn_date": "2026-11-30",
+    "agency": "California State Parks",
+    "agency_group": "CA Parks",
+    "burn_type": "Hand Pile",
+    "acres": 3.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-11-29T11:24:00-08:00",
     "approved_on": null
    }
   },
