@@ -5,7 +5,7 @@
   "source_url": "https://ssl.arb.ca.gov/pfirs/index.php?submit=Map+Page",
   "date_begin": "2026-12-04",
   "date_end": "2026-12-12",
-  "count": 137,
+  "count": 139,
   "note": "Planned and approved ignitions as published by PFIRS. Status can change through the day; confirm in PFIRS."
  },
  "features": [
@@ -763,7 +763,7 @@
     "burn_type": "Machine Pile",
     "acres": 8.0,
     "piles": null,
-    "status": "Active",
+    "status": "Patrol",
     "planned_on": "2026-12-02T07:28:00-08:00",
     "approved_on": "2026-12-03T14:43:00-08:00"
    }
@@ -786,7 +786,7 @@
     "burn_type": "Machine Pile",
     "acres": 8.0,
     "piles": null,
-    "status": "Active",
+    "status": "Patrol",
     "planned_on": "2026-12-02T07:24:00-08:00",
     "approved_on": "2026-12-03T14:57:00-08:00"
    }
@@ -809,7 +809,7 @@
     "burn_type": "Machine Pile",
     "acres": 30.0,
     "piles": null,
-    "status": "Active",
+    "status": "Patrol",
     "planned_on": "2026-12-02T07:24:00-08:00",
     "approved_on": "2026-12-03T14:40:00-08:00"
    }
@@ -832,7 +832,7 @@
     "burn_type": "Machine Pile",
     "acres": 42.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Patrol",
     "planned_on": "2026-12-02T07:24:00-08:00",
     "approved_on": "2026-12-03T14:43:00-08:00"
    }
@@ -855,7 +855,7 @@
     "burn_type": "Machine Pile",
     "acres": 7.0,
     "piles": null,
-    "status": "Active",
+    "status": "Patrol",
     "planned_on": "2026-12-03T16:17:00-08:00",
     "approved_on": "2026-12-03T16:39:00-08:00"
    }
@@ -878,7 +878,7 @@
     "burn_type": "Machine Pile",
     "acres": 26.0,
     "piles": null,
-    "status": "Active",
+    "status": "Patrol",
     "planned_on": "2026-12-02T07:24:00-08:00",
     "approved_on": "2026-12-03T14:43:00-08:00"
    }
@@ -1031,6 +1031,29 @@
     ]
    },
    "properties": {
+    "pfirs_id": "193038750",
+    "name": "Huckleberry",
+    "burn_date": "2026-12-05",
+    "agency": "US Forest Service",
+    "agency_group": "USFS",
+    "burn_type": "Machine Pile",
+    "acres": 82.0,
+    "piles": null,
+    "status": "Approved",
+    "planned_on": "2026-12-05T10:45:00-08:00",
+    "approved_on": "2026-12-05T10:54:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.108856,
+     38.808412
+    ]
+   },
+   "properties": {
     "pfirs_id": "193037771",
     "name": "Huckleberry",
     "burn_date": "2026-12-05",
@@ -1039,7 +1062,7 @@
     "burn_type": "Machine Pile",
     "acres": 5.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Active",
     "planned_on": "2026-12-04T09:41:00-08:00",
     "approved_on": "2026-12-04T14:37:00-08:00"
    }
@@ -1364,6 +1387,29 @@
     "status": "Approved",
     "planned_on": "2026-12-04T12:45:00-08:00",
     "approved_on": "2026-12-04T13:27:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.969429,
+     39.95028
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193038786",
+    "name": "NFF Hand Piles",
+    "burn_date": "2026-12-06",
+    "agency": "US Forest Service",
+    "agency_group": "USFS",
+    "burn_type": "Hand Pile",
+    "acres": 42.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-05T11:21:00-08:00",
+    "approved_on": null
    }
   },
   {
