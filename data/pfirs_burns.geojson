@@ -5,7 +5,7 @@
   "source_url": "https://ssl.arb.ca.gov/pfirs/index.php?submit=Map+Page",
   "date_begin": "2026-12-05",
   "date_end": "2026-12-13",
-  "count": 109,
+  "count": 117,
   "note": "Planned and approved ignitions as published by PFIRS. Status can change through the day; confirm in PFIRS."
  },
  "features": [
@@ -487,7 +487,7 @@
     "burn_type": "Machine Pile",
     "acres": 500.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Active",
     "planned_on": "2026-12-04T15:25:00-08:00",
     "approved_on": "2026-12-05T16:53:00-08:00"
    }
@@ -602,7 +602,7 @@
     "burn_type": "Hand Pile",
     "acres": 2.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Completed",
     "planned_on": "2026-12-02T10:59:00-08:00",
     "approved_on": "2026-12-02T15:42:00-08:00"
    }
@@ -648,7 +648,7 @@
     "burn_type": "Machine Pile",
     "acres": 200.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Active",
     "planned_on": "2026-12-04T15:25:00-08:00",
     "approved_on": "2026-12-05T16:54:00-08:00"
    }
@@ -671,9 +671,9 @@
     "burn_type": "Unknown",
     "acres": 75.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-06T11:38:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-06T17:21:00-08:00"
    }
   },
   {
@@ -720,6 +720,29 @@
     "status": "Pre-Planned",
     "planned_on": "2026-12-01T10:00:00-08:00",
     "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.702509,
+     39.845911
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193039032",
+    "name": "BCCER Broadcast Units",
+    "burn_date": "2026-12-07",
+    "agency": "CSU Chico Research Foundation",
+    "agency_group": "Private",
+    "burn_type": "Underburn",
+    "acres": 2.0,
+    "piles": null,
+    "status": "Approved",
+    "planned_on": "2026-12-06T15:28:00-08:00",
+    "approved_on": "2026-12-06T18:18:00-08:00"
    }
   },
   {
@@ -789,29 +812,6 @@
     "status": "Approved",
     "planned_on": "2026-12-03T16:24:00-08:00",
     "approved_on": "2026-12-04T16:19:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -120.547637,
-     38.50149
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193035014",
-    "name": "Doaks piles",
-    "burn_date": "2026-12-07",
-    "agency": "CAL FIRE",
-    "agency_group": "CAL FIRE",
-    "burn_type": "Hand Pile",
-    "acres": 2.0,
-    "piles": null,
-    "status": "Pre-Planned",
-    "planned_on": "2026-12-02T10:59:00-08:00",
-    "approved_on": null
    }
   },
   {
@@ -911,6 +911,29 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -121.922,
+     41.5582
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193039062",
+    "name": "Gazelle/Kudu Units",
+    "burn_date": "2026-12-07",
+    "agency": "US Forest Service",
+    "agency_group": "USFS",
+    "burn_type": "Machine Pile",
+    "acres": 600.0,
+    "piles": null,
+    "status": "Approved",
+    "planned_on": "2026-12-06T16:19:00-08:00",
+    "approved_on": "2026-12-06T17:26:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -118.32,
      35.44
     ]
@@ -993,9 +1016,9 @@
     "burn_type": "Hand Pile",
     "acres": 25.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-03T12:55:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-06T17:25:00-08:00"
    }
   },
   {
@@ -1141,6 +1164,52 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -120.969429,
+     39.95028
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193039013",
+    "name": "NFF Hand Piles",
+    "burn_date": "2026-12-07",
+    "agency": "US Forest Service",
+    "agency_group": "USFS",
+    "burn_type": "Hand Pile",
+    "acres": 35.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-06T14:14:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.969429,
+     39.95028
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193036872",
+    "name": "NFF Hand Piles",
+    "burn_date": "2026-12-07",
+    "agency": "US Forest Service",
+    "agency_group": "USFS",
+    "burn_type": "Hand Pile",
+    "acres": 40.0,
+    "piles": null,
+    "status": "Active",
+    "planned_on": "2026-12-03T15:20:00-08:00",
+    "approved_on": "2026-12-03T16:23:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -122.331967,
      40.823423
     ]
@@ -1226,6 +1295,29 @@
     "status": "Approved",
     "planned_on": "2026-12-02T17:26:00-08:00",
     "approved_on": "2026-12-03T09:44:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.8846,
+     41.5945
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193039063",
+    "name": "Stephens Units",
+    "burn_date": "2026-12-07",
+    "agency": "US Forest Service",
+    "agency_group": "USFS",
+    "burn_type": "Machine Pile",
+    "acres": 400.0,
+    "piles": null,
+    "status": "Approved",
+    "planned_on": "2026-12-06T16:19:00-08:00",
+    "approved_on": "2026-12-06T17:24:00-08:00"
    }
   },
   {
@@ -1340,6 +1432,29 @@
     "piles": 10.0,
     "status": "Pre-Planned",
     "planned_on": "2026-12-03T21:24:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.702509,
+     39.845911
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193039034",
+    "name": "BCCER Broadcast Units",
+    "burn_date": "2026-12-08",
+    "agency": "CSU Chico Research Foundation",
+    "agency_group": "Private",
+    "burn_type": "Underburn",
+    "acres": 2.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-06T15:28:00-08:00",
     "approved_on": null
    }
   },
@@ -1739,6 +1854,29 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -121.702509,
+     39.845911
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193039033",
+    "name": "BCCER Broadcast Units",
+    "burn_date": "2026-12-09",
+    "agency": "CSU Chico Research Foundation",
+    "agency_group": "Private",
+    "burn_type": "Underburn",
+    "acres": 2.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-06T15:28:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -122.321391,
      41.14822
     ]
@@ -2061,6 +2199,29 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -121.702509,
+     39.845911
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193039035",
+    "name": "BCCER Broadcast Units",
+    "burn_date": "2026-12-10",
+    "agency": "CSU Chico Research Foundation",
+    "agency_group": "Private",
+    "burn_type": "Underburn",
+    "acres": 2.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-06T15:28:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -122.321391,
      41.14822
     ]
@@ -2329,6 +2490,29 @@
     "piles": 7.0,
     "status": "Pre-Planned",
     "planned_on": "2026-12-04T15:59:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.547637,
+     38.50149
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193039025",
+    "name": "Doaks piles",
+    "burn_date": "2026-12-11",
+    "agency": "CAL FIRE",
+    "agency_group": "CAL FIRE",
+    "burn_type": "Hand Pile",
+    "acres": 2.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-06T15:19:00-08:00",
     "approved_on": null
    }
   },
