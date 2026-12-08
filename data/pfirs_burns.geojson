@@ -3,242 +3,12 @@
  "metadata": {
   "source": "CARB PFIRS public map page",
   "source_url": "https://ssl.arb.ca.gov/pfirs/index.php?submit=Map+Page",
-  "date_begin": "2026-12-06",
-  "date_end": "2026-12-14",
-  "count": 192,
+  "date_begin": "2026-12-07",
+  "date_end": "2026-12-15",
+  "count": 195,
   "note": "Planned and approved ignitions as published by PFIRS. Status can change through the day; confirm in PFIRS."
  },
  "features": [
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -120.933551,
-     38.33046
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193037567",
-    "name": "Brickyard",
-    "burn_date": "2026-12-06",
-    "agency": "CAL FIRE",
-    "agency_group": "CAL FIRE",
-    "burn_type": "Machine Pile",
-    "acres": 10.0,
-    "piles": null,
-    "status": "Approved",
-    "planned_on": "2026-12-04T08:13:00-08:00",
-    "approved_on": "2026-12-04T14:23:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -121.52,
-     40.44
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193036101",
-    "name": "Bullskin",
-    "burn_date": "2026-12-06",
-    "agency": "FWS Forestry LLC",
-    "agency_group": "Private",
-    "burn_type": "Machine Pile",
-    "acres": 11.0,
-    "piles": null,
-    "status": "Approved",
-    "planned_on": "2026-12-03T08:58:00-08:00",
-    "approved_on": "2026-12-04T08:29:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -121.922,
-     41.5582
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193038380",
-    "name": "Gazelle/Kudu Units",
-    "burn_date": "2026-12-06",
-    "agency": "US Forest Service",
-    "agency_group": "USFS",
-    "burn_type": "Machine Pile",
-    "acres": 500.0,
-    "piles": null,
-    "status": "Active",
-    "planned_on": "2026-12-04T15:25:00-08:00",
-    "approved_on": "2026-12-05T16:53:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -122.720636,
-     38.844891
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193037980",
-    "name": "Hoberg Unit",
-    "burn_date": "2026-12-06",
-    "agency": "CAL FIRE",
-    "agency_group": "CAL FIRE",
-    "burn_type": "Hand Pile",
-    "acres": 0.25,
-    "piles": null,
-    "status": "Approved",
-    "planned_on": "2026-12-04T12:30:00-08:00",
-    "approved_on": "2026-12-04T13:28:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -123.5186,
-     40.8892
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193038210",
-    "name": "LT 121",
-    "burn_date": "2026-12-06",
-    "agency": "US Forest Service",
-    "agency_group": "USFS",
-    "burn_type": "Landing Pile",
-    "acres": 50.0,
-    "piles": null,
-    "status": "Approved",
-    "planned_on": "2026-12-04T13:52:00-08:00",
-    "approved_on": "2026-12-04T14:34:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -122.698151,
-     38.829008
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193038049",
-    "name": "Lakewood Pines",
-    "burn_date": "2026-12-06",
-    "agency": "CAL FIRE",
-    "agency_group": "CAL FIRE",
-    "burn_type": "Hand Pile",
-    "acres": 0.25,
-    "piles": null,
-    "status": "Approved",
-    "planned_on": "2026-12-04T12:45:00-08:00",
-    "approved_on": "2026-12-04T13:27:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -120.969429,
-     39.95028
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193038820",
-    "name": "NFF Hand Piles",
-    "burn_date": "2026-12-06",
-    "agency": "US Forest Service",
-    "agency_group": "USFS",
-    "burn_type": "Hand Pile",
-    "acres": 30.0,
-    "piles": null,
-    "status": "Patrol",
-    "planned_on": "2026-12-05T14:58:00-08:00",
-    "approved_on": "2026-12-07T07:54:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -120.649022,
-     38.385916
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193035013",
-    "name": "Pine Acres piles",
-    "burn_date": "2026-12-06",
-    "agency": "CAL FIRE",
-    "agency_group": "CAL FIRE",
-    "burn_type": "Hand Pile",
-    "acres": 2.0,
-    "piles": null,
-    "status": "Completed",
-    "planned_on": "2026-12-02T10:59:00-08:00",
-    "approved_on": "2026-12-02T15:42:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -122.676807,
-     38.811471
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193037988",
-    "name": "Rd 500",
-    "burn_date": "2026-12-06",
-    "agency": "CAL FIRE",
-    "agency_group": "CAL FIRE",
-    "burn_type": "Hand Pile",
-    "acres": 0.25,
-    "piles": null,
-    "status": "Approved",
-    "planned_on": "2026-12-04T12:30:00-08:00",
-    "approved_on": "2026-12-04T13:28:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -121.8846,
-     41.5945
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193038387",
-    "name": "Stephens Units",
-    "burn_date": "2026-12-06",
-    "agency": "US Forest Service",
-    "agency_group": "USFS",
-    "burn_type": "Machine Pile",
-    "acres": 200.0,
-    "piles": null,
-    "status": "Active",
-    "planned_on": "2026-12-04T15:25:00-08:00",
-    "approved_on": "2026-12-05T16:54:00-08:00"
-   }
-  },
   {
    "type": "Feature",
    "geometry": {
@@ -372,7 +142,7 @@
     "burn_type": "Underburn",
     "acres": 2.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Completed",
     "planned_on": "2026-12-06T15:28:00-08:00",
     "approved_on": "2026-12-06T18:18:00-08:00"
    }
@@ -418,7 +188,7 @@
     "burn_type": "Hand Pile",
     "acres": 0.5,
     "piles": null,
-    "status": "Approved",
+    "status": "Completed",
     "planned_on": "2026-12-07T08:59:00-08:00",
     "approved_on": "2026-12-07T09:52:00-08:00"
    }
@@ -462,34 +232,11 @@
     "agency": "California State Parks",
     "agency_group": "CA Parks",
     "burn_type": "Hand Pile",
-    "acres": 1.0,
+    "acres": 0.25,
     "piles": null,
-    "status": "Approved",
+    "status": "Completed",
     "planned_on": "2026-12-03T16:24:00-08:00",
     "approved_on": "2026-12-04T16:19:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -122.235473,
-     40.185756
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193033614",
-    "name": "Dog Island Park/ Samuel Ayes-Fuels Reduction Project",
-    "burn_date": "2026-12-07",
-    "agency": "Red Bluff Fire Department",
-    "agency_group": "Local Fire",
-    "burn_type": "Underburn",
-    "acres": 11.7,
-    "piles": null,
-    "status": "Approved",
-    "planned_on": "2026-12-01T14:44:00-08:00",
-    "approved_on": "2026-12-07T09:58:00-08:00"
    }
   },
   {
@@ -855,7 +602,7 @@
     "burn_type": "Hand Pile",
     "acres": 8.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Active",
     "planned_on": "2026-12-06T21:23:00-08:00",
     "approved_on": "2026-12-07T08:35:00-08:00"
    }
@@ -922,9 +669,9 @@
     "agency": "US Forest Service",
     "agency_group": "USFS",
     "burn_type": "Hand Pile",
-    "acres": 35.0,
+    "acres": 43.0,
     "piles": null,
-    "status": "Active",
+    "status": "Patrol",
     "planned_on": "2026-12-06T14:14:00-08:00",
     "approved_on": "2026-12-07T07:56:00-08:00"
    }
@@ -1361,9 +1108,9 @@
     "burn_type": "Hand Pile",
     "acres": null,
     "piles": 10.0,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-03T21:24:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-08T05:52:00-08:00"
    }
   },
   {
@@ -1394,29 +1141,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -120.236859,
-     38.265015
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193039564",
-    "name": "Big Trees National Forest Unit",
-    "burn_date": "2026-12-08",
-    "agency": "California State Parks",
-    "agency_group": "CA Parks",
-    "burn_type": "Hand Pile",
-    "acres": 0.5,
-    "piles": null,
-    "status": "Approved",
-    "planned_on": "2026-12-07T08:59:00-08:00",
-    "approved_on": "2026-12-07T09:50:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -121.9904,
      41.2404
     ]
@@ -1430,7 +1154,7 @@
     "burn_type": "Landing Pile",
     "acres": 11.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Active",
     "planned_on": "2026-12-07T09:39:00-08:00",
     "approved_on": "2026-12-07T16:58:00-08:00"
    }
@@ -1456,6 +1180,52 @@
     "status": "Approved",
     "planned_on": "2026-12-03T16:24:00-08:00",
     "approved_on": "2026-12-07T16:05:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.344121,
+     39.337564
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193041348",
+    "name": "Daugherty Hill WA - Dozer Piles Unit 1",
+    "burn_date": "2026-12-08",
+    "agency": "North Central Region",
+    "agency_group": "Private",
+    "burn_type": "Machine Pile",
+    "acres": 2.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-08T06:37:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.341566,
+     39.333573
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193041347",
+    "name": "Daugherty Hill WA - Hand Piles",
+    "burn_date": "2026-12-08",
+    "agency": "North Central Region",
+    "agency_group": "Private",
+    "burn_type": "Hand Pile",
+    "acres": 2.0,
+    "piles": null,
+    "status": "Approved",
+    "planned_on": "2026-12-08T06:37:00-08:00",
+    "approved_on": "2026-12-08T08:21:00-08:00"
    }
   },
   {
@@ -1890,9 +1660,9 @@
     "burn_type": "Landing Pile",
     "acres": 28.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-07T16:44:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-08T08:24:00-08:00"
    }
   },
   {
@@ -1913,9 +1683,9 @@
     "burn_type": "Landing Pile",
     "acres": 30.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-07T16:44:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-08T08:22:00-08:00"
    }
   },
   {
@@ -2028,9 +1798,9 @@
     "burn_type": "Machine Pile",
     "acres": 92.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-07T13:44:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-08T08:20:00-08:00"
    }
   },
   {
@@ -2189,9 +1959,32 @@
     "burn_type": "Landing Pile",
     "acres": 1.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Active",
     "planned_on": "2026-12-07T09:39:00-08:00",
     "approved_on": "2026-12-07T16:55:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.708,
+     41.4357
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193041288",
+    "name": "Merlo",
+    "burn_date": "2026-12-08",
+    "agency": "Cross Contour, LLC",
+    "agency_group": "Private",
+    "burn_type": "Machine Pile",
+    "acres": 25.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-07T21:17:00-08:00",
+    "approved_on": null
    }
   },
   {
@@ -2258,9 +2051,32 @@
     "burn_type": "Hand Pile",
     "acres": 35.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Active",
     "planned_on": "2026-12-07T12:32:00-08:00",
     "approved_on": "2026-12-07T14:41:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.710665,
+     38.944264
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193041305",
+    "name": "MosquitoEFRT Contract Operations",
+    "burn_date": "2026-12-08",
+    "agency": "Red Mtn. Resource LLC",
+    "agency_group": "Private",
+    "burn_type": "Machine Pile",
+    "acres": 20.0,
+    "piles": null,
+    "status": "Active",
+    "planned_on": "2026-12-07T21:32:00-08:00",
+    "approved_on": "2026-12-08T08:12:00-08:00"
    }
   },
   {
@@ -2281,7 +2097,7 @@
     "burn_type": "Hand Pile",
     "acres": 100.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Active",
     "planned_on": "2026-12-07T13:04:00-08:00",
     "approved_on": "2026-12-07T14:30:00-08:00"
    }
@@ -2465,7 +2281,7 @@
     "burn_type": "Hand Pile",
     "acres": 2.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Active",
     "planned_on": "2026-12-07T12:32:00-08:00",
     "approved_on": "2026-12-07T16:39:00-08:00"
    }
@@ -2590,6 +2406,29 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -122.635965,
+     40.66159
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193041406",
+    "name": "Whiskeytown Park wide pile Burn",
+    "burn_date": "2026-12-08",
+    "agency": "National Park Service",
+    "agency_group": "NPS",
+    "burn_type": "Hand Pile",
+    "acres": 10.0,
+    "piles": null,
+    "status": "Approved",
+    "planned_on": "2026-12-08T07:51:00-08:00",
+    "approved_on": "2026-12-08T08:20:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -122.115027,
      37.749576
     ]
@@ -2603,9 +2442,9 @@
     "burn_type": "Landing Pile",
     "acres": null,
     "piles": 3.0,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-04T15:59:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-08T05:53:00-08:00"
    }
   },
   {
@@ -2626,9 +2465,9 @@
     "burn_type": "Landing Pile",
     "acres": null,
     "piles": 7.0,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-04T15:59:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-08T05:57:00-08:00"
    }
   },
   {
@@ -2672,9 +2511,9 @@
     "burn_type": "Machine Pile",
     "acres": 0.2,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-07T06:47:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-08T08:32:00-08:00"
    }
   },
   {
@@ -2718,9 +2557,9 @@
     "burn_type": "Underburn",
     "acres": 2.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-06T15:28:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-08T07:29:00-08:00"
    }
   },
   {
@@ -2764,9 +2603,9 @@
     "burn_type": "Underburn",
     "acres": 11.7,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-01T14:44:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-08T08:11:00-08:00"
    }
   },
   {
@@ -2797,6 +2636,29 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     0.0,
+     0.0
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193041357",
+    "name": "Dulcy Meadow",
+    "burn_date": "2026-12-09",
+    "agency": "Other Tribe",
+    "agency_group": "Private",
+    "burn_type": "Underburn",
+    "acres": 8.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-08T06:38:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -122.7175,
      39.992
     ]
@@ -2810,9 +2672,9 @@
     "burn_type": "Hand Pile",
     "acres": 81.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-07T12:04:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-08T08:10:00-08:00"
    }
   },
   {
@@ -2856,9 +2718,9 @@
     "burn_type": "Hand Pile",
     "acres": 1.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-07T06:49:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-08T08:14:00-08:00"
    }
   },
   {
@@ -3119,6 +2981,29 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -120.530548,
+     38.961342
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193041491",
+    "name": "Long Shanks 57",
+    "burn_date": "2026-12-09",
+    "agency": "US Forest Service",
+    "agency_group": "USFS",
+    "burn_type": "Machine Pile",
+    "acres": 276.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-08T08:45:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -123.41521,
      39.17652
     ]
@@ -3155,8 +3040,31 @@
     "burn_type": "Machine Pile",
     "acres": 30.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-07T12:04:00-08:00",
+    "approved_on": "2026-12-08T08:09:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.969429,
+     39.95028
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193041553",
+    "name": "NFF Hand Piles",
+    "burn_date": "2026-12-09",
+    "agency": "US Forest Service",
+    "agency_group": "USFS",
+    "burn_type": "Hand Pile",
+    "acres": 100.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-08T09:05:00-08:00",
     "approved_on": null
    }
   },
@@ -3178,9 +3086,9 @@
     "burn_type": "Machine Pile",
     "acres": 2.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-07T06:52:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-08T07:30:00-08:00"
    }
   },
   {
@@ -4422,6 +4330,167 @@
     "piles": 7.0,
     "status": "Pre-Planned",
     "planned_on": "2026-12-04T15:59:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.37193,
+     37.05787
+    ]
+   },
+   "properties": {
+    "pfirs_id": "192956102",
+    "name": "4 Lanes Unit 3",
+    "burn_date": "2026-12-15",
+    "agency": "Fresno County",
+    "agency_group": "Private",
+    "burn_type": "Hand Pile",
+    "acres": 7.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-10-12T08:33:00-07:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.235473,
+     40.185756
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193033623",
+    "name": "Dog Island Park/ Samuel Ayes-Fuels Reduction Project",
+    "burn_date": "2026-12-15",
+    "agency": "Red Bluff Fire Department",
+    "agency_group": "Local Fire",
+    "burn_type": "Underburn",
+    "acres": 11.7,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-01T14:44:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.0462,
+     41.1017
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193027024",
+    "name": "Stoney Breaker",
+    "burn_date": "2026-12-15",
+    "agency": "Bureau of Land Management",
+    "agency_group": "BLM",
+    "burn_type": "Hand Pile",
+    "acres": 20.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-11-23T16:27:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.899069,
+     38.131592
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193040824",
+    "name": "Tomales Bay Air Curtain Burner",
+    "burn_date": "2026-12-15",
+    "agency": "California State Parks",
+    "agency_group": "CA Parks",
+    "burn_type": "Hand Pile",
+    "acres": null,
+    "piles": 5.0,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-07T14:58:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.899069,
+     38.131592
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193040914",
+    "name": "Tomales Bay Air Curtain Burner",
+    "burn_date": "2026-12-15",
+    "agency": "California State Parks",
+    "agency_group": "CA Parks",
+    "burn_type": "Hand Pile",
+    "acres": null,
+    "piles": 5.0,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-07T15:39:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.115027,
+     37.749576
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193038565",
+    "name": "Zone 1",
+    "burn_date": "2026-12-15",
+    "agency": "Earth Foundries, Inc.",
+    "agency_group": "Private",
+    "burn_type": "Landing Pile",
+    "acres": null,
+    "piles": 3.0,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-04T16:06:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.115027,
+     37.749576
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193038566",
+    "name": "Zone 1",
+    "burn_date": "2026-12-15",
+    "agency": "Earth Foundries, Inc.",
+    "agency_group": "Private",
+    "burn_type": "Landing Pile",
+    "acres": null,
+    "piles": 7.0,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-04T16:06:00-08:00",
     "approved_on": null
    }
   }
