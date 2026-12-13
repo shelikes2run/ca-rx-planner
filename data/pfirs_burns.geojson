@@ -5,7 +5,7 @@
   "source_url": "https://ssl.arb.ca.gov/pfirs/index.php?submit=Map+Page",
   "date_begin": "2026-12-11",
   "date_end": "2026-12-19",
-  "count": 124,
+  "count": 127,
   "note": "Planned and approved ignitions as published by PFIRS. Status can change through the day; confirm in PFIRS."
  },
  "features": [
@@ -142,7 +142,7 @@
     "burn_type": "Hand Pile",
     "acres": 2.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Completed",
     "planned_on": "2026-12-06T15:19:00-08:00",
     "approved_on": "2026-12-10T15:37:00-08:00"
    }
@@ -970,7 +970,7 @@
     "burn_type": "Underburn",
     "acres": 98.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Patrol",
     "planned_on": "2026-12-09T10:16:00-08:00",
     "approved_on": "2026-12-11T13:24:00-08:00"
    }
@@ -1039,9 +1039,9 @@
     "burn_type": "Landing Pile",
     "acres": null,
     "piles": 7.0,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-10T10:08:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-12T07:38:00-08:00"
    }
   },
   {
@@ -2222,6 +2222,29 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -120.601761,
+     35.059675
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193046259",
+    "name": "4.97 Unit",
+    "burn_date": "2026-12-16",
+    "agency": "CAL FIRE",
+    "agency_group": "CAL FIRE",
+    "burn_type": "Underburn",
+    "acres": 4.97,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-12T15:27:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -122.235473,
      40.185756
     ]
@@ -2475,6 +2498,29 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -121.57,
+     36.308
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193046238",
+    "name": "Unit 2 CLMIRA",
+    "burn_date": "2026-12-16",
+    "agency": "US Forest Service",
+    "agency_group": "USFS",
+    "burn_type": "Underburn",
+    "acres": 20.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-12T13:10:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -121.11547,
      39.319001
     ]
@@ -2697,6 +2743,29 @@
     "piles": 5.0,
     "status": "Pre-Planned",
     "planned_on": "2026-12-07T15:39:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.57,
+     36.308
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193046239",
+    "name": "Unit 2 CLMIRA",
+    "burn_date": "2026-12-17",
+    "agency": "US Forest Service",
+    "agency_group": "USFS",
+    "burn_type": "Underburn",
+    "acres": 10.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-12T13:10:00-08:00",
     "approved_on": null
    }
   },
