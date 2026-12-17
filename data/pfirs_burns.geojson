@@ -5,7 +5,7 @@
   "source_url": "https://ssl.arb.ca.gov/pfirs/index.php?submit=Map+Page",
   "date_begin": "2026-12-15",
   "date_end": "2026-12-23",
-  "count": 146,
+  "count": 149,
   "note": "Planned and approved ignitions as published by PFIRS. Status can change through the day; confirm in PFIRS."
  },
  "features": [
@@ -648,7 +648,7 @@
     "burn_type": "Underburn",
     "acres": 1.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Completed",
     "planned_on": "2026-12-10T14:46:00-08:00",
     "approved_on": "2026-12-15T07:26:00-08:00"
    }
@@ -1085,7 +1085,7 @@
     "burn_type": "Hand Pile",
     "acres": null,
     "piles": 5.0,
-    "status": "Approved",
+    "status": "Completed",
     "planned_on": "2026-12-07T15:39:00-08:00",
     "approved_on": "2026-12-15T07:32:00-08:00"
    }
@@ -2143,7 +2143,7 @@
     "burn_type": "Machine Pile",
     "acres": 5.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Active",
     "planned_on": "2026-12-14T07:46:00-08:00",
     "approved_on": "2026-12-14T14:04:00-08:00"
    }
@@ -2222,6 +2222,29 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -121.989445,
+     41.197097
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193078910",
+    "name": "East Siskiyou",
+    "burn_date": "2026-12-17",
+    "agency": "Wyntoon Timberlands LLC",
+    "agency_group": "Private",
+    "burn_type": "Landing Pile",
+    "acres": 25.0,
+    "piles": null,
+    "status": "Approved",
+    "planned_on": "2026-12-16T16:26:00-08:00",
+    "approved_on": "2026-12-16T16:50:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -120.063121,
      38.879041
     ]
@@ -2238,6 +2261,29 @@
     "status": "Approved",
     "planned_on": "2026-12-16T09:13:00-08:00",
     "approved_on": "2026-12-16T13:23:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.955,
+     38.955
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193078924",
+    "name": "Foresthill Loop",
+    "burn_date": "2026-12-17",
+    "agency": "California State Parks",
+    "agency_group": "CA Parks",
+    "burn_type": "Hand Pile",
+    "acres": 0.5,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-16T16:30:00-08:00",
+    "approved_on": null
    }
   },
   {
@@ -2373,9 +2419,9 @@
     "burn_type": "Machine Pile",
     "acres": 20.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-15T11:04:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-16T16:51:00-08:00"
    }
   },
   {
@@ -2422,6 +2468,29 @@
     "status": "Approved",
     "planned_on": "2026-12-15T12:08:00-08:00",
     "approved_on": "2026-12-16T10:53:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.153689,
+     41.26956
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193078911",
+    "name": "North Siskiyou",
+    "burn_date": "2026-12-17",
+    "agency": "Wyntoon Timberlands LLC",
+    "agency_group": "Private",
+    "burn_type": "Landing Pile",
+    "acres": 5.0,
+    "piles": null,
+    "status": "Approved",
+    "planned_on": "2026-12-16T16:26:00-08:00",
+    "approved_on": "2026-12-16T16:48:00-08:00"
    }
   },
   {
@@ -2557,9 +2626,9 @@
     "burn_type": "Landing Pile",
     "acres": 20.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-16T15:08:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-16T16:29:00-08:00"
    }
   },
   {
@@ -2628,29 +2697,6 @@
     "piles": null,
     "status": "Pre-Planned",
     "planned_on": "2026-12-10T08:59:00-08:00",
-    "approved_on": null
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -122.677377,
-     37.929998
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193045109",
-    "name": "MGP",
-    "burn_date": "2026-12-18",
-    "agency": "Audubon Canyon Ranch",
-    "agency_group": "Private",
-    "burn_type": "Underburn",
-    "acres": 1.0,
-    "piles": null,
-    "status": "Pre-Planned",
-    "planned_on": "2026-12-10T14:46:00-08:00",
     "approved_on": null
    }
   },
@@ -2812,6 +2858,29 @@
     "piles": null,
     "status": "Pre-Planned",
     "planned_on": "2026-12-16T12:47:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -117.156064,
+     34.250812
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193078875",
+    "name": "HESR Mid-camp fuel break",
+    "burn_date": "2026-12-20",
+    "agency": "CAL FIRE",
+    "agency_group": "CAL FIRE",
+    "burn_type": "Hand Pile",
+    "acres": 2.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-16T16:10:00-08:00",
     "approved_on": null
    }
   },
