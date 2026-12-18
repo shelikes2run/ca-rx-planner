@@ -5,7 +5,7 @@
   "source_url": "https://ssl.arb.ca.gov/pfirs/index.php?submit=Map+Page",
   "date_begin": "2026-12-17",
   "date_end": "2026-12-25",
-  "count": 94,
+  "count": 101,
   "note": "Planned and approved ignitions as published by PFIRS. Status can change through the day; confirm in PFIRS."
  },
  "features": [
@@ -37,29 +37,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -122.704479,
-     38.833458
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193076906",
-    "name": "Calso Unit",
-    "burn_date": "2026-12-17",
-    "agency": "CAL FIRE",
-    "agency_group": "CAL FIRE",
-    "burn_type": "Hand Pile",
-    "acres": 1.0,
-    "piles": null,
-    "status": "Pre-Planned",
-    "planned_on": "2026-12-14T16:42:00-08:00",
-    "approved_on": null
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -120.90924,
      38.23804
     ]
@@ -73,7 +50,7 @@
     "burn_type": "Hand Pile",
     "acres": 19.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Active",
     "planned_on": "2026-12-17T08:31:00-08:00",
     "approved_on": "2026-12-17T10:58:00-08:00"
    }
@@ -96,7 +73,7 @@
     "burn_type": "Hand Pile",
     "acres": 117.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Active",
     "planned_on": "2026-12-17T08:32:00-08:00",
     "approved_on": "2026-12-17T10:59:00-08:00"
    }
@@ -165,7 +142,7 @@
     "burn_type": "Hand Pile",
     "acres": 1.14,
     "piles": null,
-    "status": "Approved",
+    "status": "Patrol",
     "planned_on": "2026-12-16T09:13:00-08:00",
     "approved_on": "2026-12-16T13:23:00-08:00"
    }
@@ -464,7 +441,7 @@
     "burn_type": "Hand Pile",
     "acres": 7.7,
     "piles": null,
-    "status": "Approved",
+    "status": "Active",
     "planned_on": "2026-12-17T08:32:00-08:00",
     "approved_on": "2026-12-17T10:12:00-08:00"
    }
@@ -628,29 +605,6 @@
     "status": "Approved",
     "planned_on": "2026-12-16T15:08:00-08:00",
     "approved_on": "2026-12-16T16:29:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -122.30722,
-     38.47222
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193076845",
-    "name": "1",
-    "burn_date": "2026-12-18",
-    "agency": "CAL FIRE",
-    "agency_group": "CAL FIRE",
-    "burn_type": "Underburn",
-    "acres": 20.0,
-    "piles": null,
-    "status": "Pre-Planned",
-    "planned_on": "2026-12-14T16:10:00-08:00",
-    "approved_on": null
    }
   },
   {
@@ -842,6 +796,29 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -121.51,
+     40.48
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193036094",
+    "name": "High Heels",
+    "burn_date": "2026-12-18",
+    "agency": "FWS Forestry LLC",
+    "agency_group": "Private",
+    "burn_type": "Machine Pile",
+    "acres": 2.5,
+    "piles": null,
+    "status": "Completed",
+    "planned_on": "2026-12-03T08:58:00-08:00",
+    "approved_on": "2026-12-03T16:04:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -122.03574,
      40.314832
     ]
@@ -924,7 +901,7 @@
     "burn_type": "Machine Pile",
     "acres": 4.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Active",
     "planned_on": "2026-12-17T14:35:00-08:00",
     "approved_on": "2026-12-17T16:08:00-08:00"
    }
@@ -1108,9 +1085,32 @@
     "burn_type": "Hand Pile",
     "acres": 10.0,
     "piles": null,
-    "status": "Active",
+    "status": "Patrol",
     "planned_on": "2026-12-17T12:22:00-08:00",
     "approved_on": "2026-12-17T16:09:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.492955,
+     37.233085
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193081850",
+    "name": "2026-North Fork Saw Mill Unit",
+    "burn_date": "2026-12-19",
+    "agency": "UC Cooperative Extension",
+    "agency_group": "Local Non-Fire",
+    "burn_type": "Hand Pile",
+    "acres": 2.0,
+    "piles": null,
+    "status": "Approved",
+    "planned_on": "2026-12-18T15:39:00-08:00",
+    "approved_on": "2026-12-18T15:39:00-08:00"
    }
   },
   {
@@ -1246,9 +1246,9 @@
     "burn_type": "Hand Pile",
     "acres": 0.5,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-16T12:47:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-18T11:24:00-08:00"
    }
   },
   {
@@ -1269,9 +1269,9 @@
     "burn_type": "Underburn",
     "acres": 1.7,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-15T08:06:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-18T15:37:00-08:00"
    }
   },
   {
@@ -1325,6 +1325,52 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -120.968898,
+     38.383922
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193081788",
+    "name": "Rancho Arroyo Seco Grasslands",
+    "burn_date": "2026-12-19",
+    "agency": "CAL FIRE",
+    "agency_group": "CAL FIRE",
+    "burn_type": "Underburn",
+    "acres": 10.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-18T15:04:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.33725,
+     39.10915
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193081667",
+    "name": "Robinson Creek Rd. SMP 26-47 Piles",
+    "burn_date": "2026-12-19",
+    "agency": "Private Landowner",
+    "agency_group": "Private",
+    "burn_type": "Machine Pile",
+    "acres": 2.0,
+    "piles": null,
+    "status": "Approved",
+    "planned_on": "2026-12-18T13:46:00-08:00",
+    "approved_on": "2026-12-18T13:50:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -122.076987,
      37.218291
     ]
@@ -1364,6 +1410,29 @@
     "status": "Approved",
     "planned_on": "2026-12-17T12:22:00-08:00",
     "approved_on": "2026-12-17T16:10:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.688799,
+     39.878513
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193081528",
+    "name": "Dead Standing",
+    "burn_date": "2026-12-20",
+    "agency": "Higgins Ridge LLC",
+    "agency_group": "Private",
+    "burn_type": "Machine Pile",
+    "acres": 5.0,
+    "piles": null,
+    "status": "Approved",
+    "planned_on": "2026-12-18T12:08:00-08:00",
+    "approved_on": "2026-12-18T13:52:00-08:00"
    }
   },
   {
@@ -1417,6 +1486,29 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -121.835733,
+     40.792754
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193081642",
+    "name": "Nam Rim",
+    "burn_date": "2026-12-20",
+    "agency": "FWS Forestry LLC",
+    "agency_group": "Private",
+    "burn_type": "Machine Pile",
+    "acres": 4.0,
+    "piles": null,
+    "status": "Approved",
+    "planned_on": "2026-12-18T13:27:00-08:00",
+    "approved_on": "2026-12-18T15:10:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -122.962188,
      38.887558
     ]
@@ -1440,6 +1532,29 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -123.33725,
+     39.10915
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193081668",
+    "name": "Robinson Creek Rd. SMP 26-47 Piles",
+    "burn_date": "2026-12-20",
+    "agency": "Private Landowner",
+    "agency_group": "Private",
+    "burn_type": "Machine Pile",
+    "acres": 1.0,
+    "piles": null,
+    "status": "Approved",
+    "planned_on": "2026-12-18T13:46:00-08:00",
+    "approved_on": "2026-12-18T13:51:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -121.702595,
      39.845976
     ]
@@ -1456,6 +1571,29 @@
     "status": "Pre-Planned",
     "planned_on": "2026-12-17T06:55:00-08:00",
     "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.862899,
+     40.741242
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193081643",
+    "name": "Bullskin",
+    "burn_date": "2026-12-21",
+    "agency": "FWS Forestry LLC",
+    "agency_group": "Private",
+    "burn_type": "Machine Pile",
+    "acres": 11.0,
+    "piles": null,
+    "status": "Approved",
+    "planned_on": "2026-12-18T13:27:00-08:00",
+    "approved_on": "2026-12-18T15:27:00-08:00"
    }
   },
   {
@@ -1961,6 +2099,29 @@
     "piles": null,
     "status": "Pre-Planned",
     "planned_on": "2026-12-17T12:22:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.931342,
+     38.924626
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193081503",
+    "name": "Western States Trail",
+    "burn_date": "2026-12-22",
+    "agency": "California State Parks",
+    "agency_group": "CA Parks",
+    "burn_type": "Hand Pile",
+    "acres": 0.25,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-18T11:59:00-08:00",
     "approved_on": null
    }
   },
