@@ -5,7 +5,7 @@
   "source_url": "https://ssl.arb.ca.gov/pfirs/index.php?submit=Map+Page",
   "date_begin": "2026-12-18",
   "date_end": "2026-12-26",
-  "count": 79,
+  "count": 82,
   "note": "Planned and approved ignitions as published by PFIRS. Status can change through the day; confirm in PFIRS."
  },
  "features": [
@@ -648,7 +648,7 @@
     "burn_type": "Hand Pile",
     "acres": 0.5,
     "piles": null,
-    "status": "Approved",
+    "status": "Patrol",
     "planned_on": "2026-12-16T12:47:00-08:00",
     "approved_on": "2026-12-18T11:24:00-08:00"
    }
@@ -819,6 +819,75 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -119.486467,
+     37.203351
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193082071",
+    "name": "2026-Lark Piles RX Unit 1",
+    "burn_date": "2026-12-20",
+    "agency": "UC Cooperative Extension",
+    "agency_group": "Local Non-Fire",
+    "burn_type": "Hand Pile",
+    "acres": 50.0,
+    "piles": null,
+    "status": "Approved",
+    "planned_on": "2026-12-19T13:10:00-08:00",
+    "approved_on": "2026-12-19T13:10:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.485902,
+     37.202421
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193082083",
+    "name": "2026-Lark Piles RX Unit 2",
+    "burn_date": "2026-12-20",
+    "agency": "UC Cooperative Extension",
+    "agency_group": "Local Non-Fire",
+    "burn_type": "Hand Pile",
+    "acres": 70.0,
+    "piles": null,
+    "status": "Approved",
+    "planned_on": "2026-12-19T13:11:00-08:00",
+    "approved_on": "2026-12-19T13:11:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.492955,
+     37.233085
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193082077",
+    "name": "2026-North Fork Saw Mill Unit",
+    "burn_date": "2026-12-20",
+    "agency": "UC Cooperative Extension",
+    "agency_group": "Local Non-Fire",
+    "burn_type": "Hand Pile",
+    "acres": 2.0,
+    "piles": null,
+    "status": "Approved",
+    "planned_on": "2026-12-19T13:10:00-08:00",
+    "approved_on": "2026-12-19T13:10:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -121.688799,
      39.878513
     ]
@@ -855,9 +924,9 @@
     "burn_type": "Hand Pile",
     "acres": 0.5,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-16T12:47:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-19T12:30:00-08:00"
    }
   },
   {
@@ -878,9 +947,9 @@
     "burn_type": "Hand Pile",
     "acres": 2.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-16T16:10:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-19T12:33:00-08:00"
    }
   },
   {
