@@ -5,7 +5,7 @@
   "source_url": "https://ssl.arb.ca.gov/pfirs/index.php?submit=Map+Page",
   "date_begin": "2026-12-17",
   "date_end": "2026-12-25",
-  "count": 101,
+  "count": 103,
   "note": "Planned and approved ignitions as published by PFIRS. Status can change through the day; confirm in PFIRS."
  },
  "features": [
@@ -260,29 +260,6 @@
     "status": "Patrol",
     "planned_on": "2026-12-17T10:27:00-08:00",
     "approved_on": "2026-12-17T10:28:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -120.908148,
-     38.887861
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193044583",
-    "name": "Lewis Ranch",
-    "burn_date": "2026-12-17",
-    "agency": "The American River Conservancy",
-    "agency_group": "Private",
-    "burn_type": "Hand Pile",
-    "acres": 6.0,
-    "piles": null,
-    "status": "Approved",
-    "planned_on": "2026-12-10T08:59:00-08:00",
-    "approved_on": "2026-12-16T14:00:00-08:00"
    }
   },
   {
@@ -853,9 +830,9 @@
     "agency": "The American River Conservancy",
     "agency_group": "Private",
     "burn_type": "Hand Pile",
-    "acres": 6.0,
+    "acres": 4.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Completed",
     "planned_on": "2026-12-10T08:59:00-08:00",
     "approved_on": "2026-12-17T16:40:00-08:00"
    }
@@ -1271,7 +1248,7 @@
     "piles": null,
     "status": "Approved",
     "planned_on": "2026-12-15T08:06:00-08:00",
-    "approved_on": "2026-12-18T15:37:00-08:00"
+    "approved_on": "2026-12-18T15:44:00-08:00"
    }
   },
   {
@@ -1338,9 +1315,9 @@
     "burn_type": "Underburn",
     "acres": 10.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-18T15:04:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-18T15:53:00-08:00"
    }
   },
   {
@@ -1384,9 +1361,9 @@
     "burn_type": "Underburn",
     "acres": 1.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-15T08:06:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-18T15:51:00-08:00"
    }
   },
   {
@@ -1555,6 +1532,29 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -122.501944,
+     38.367222
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193081996",
+    "name": "All Hands Ecology - BP - Piles",
+    "burn_date": "2026-12-21",
+    "agency": "Audubon Canyon Ranch",
+    "agency_group": "Private",
+    "burn_type": "Hand Pile",
+    "acres": null,
+    "piles": 15.0,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-18T16:32:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -121.702595,
      39.845976
     ]
@@ -1693,6 +1693,29 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -120.908148,
+     38.887861
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193081867",
+    "name": "Lewis Ranch",
+    "burn_date": "2026-12-21",
+    "agency": "The American River Conservancy",
+    "agency_group": "Private",
+    "burn_type": "Hand Pile",
+    "acres": 6.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-18T15:45:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -121.699127,
      39.862088
     ]
@@ -1821,9 +1844,9 @@
     "burn_type": "Underburn",
     "acres": 1.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-17T16:51:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-18T16:13:00-08:00"
    }
   },
   {
@@ -1984,6 +2007,29 @@
     "piles": null,
     "status": "Pre-Planned",
     "planned_on": "2026-12-18T07:28:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.908148,
+     38.887861
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193081869",
+    "name": "Lewis Ranch",
+    "burn_date": "2026-12-22",
+    "agency": "The American River Conservancy",
+    "agency_group": "Private",
+    "burn_type": "Hand Pile",
+    "acres": 6.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-18T15:45:00-08:00",
     "approved_on": null
    }
   },
