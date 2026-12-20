@@ -5,7 +5,7 @@
   "source_url": "https://ssl.arb.ca.gov/pfirs/index.php?submit=Map+Page",
   "date_begin": "2026-12-19",
   "date_end": "2026-12-27",
-  "count": 61,
+  "count": 68,
   "note": "Planned and approved ignitions as published by PFIRS. Status can change through the day; confirm in PFIRS."
  },
  "features": [
@@ -428,52 +428,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -117.240024,
-     34.252289
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193078522",
-    "name": "General Fuel Reduction/Management",
-    "burn_date": "2026-12-20",
-    "agency": "CAL FIRE",
-    "agency_group": "CAL FIRE",
-    "burn_type": "Hand Pile",
-    "acres": 0.5,
-    "piles": null,
-    "status": "Approved",
-    "planned_on": "2026-12-16T12:47:00-08:00",
-    "approved_on": "2026-12-19T12:30:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -117.156064,
-     34.250812
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193078875",
-    "name": "HESR Mid-camp fuel break",
-    "burn_date": "2026-12-20",
-    "agency": "CAL FIRE",
-    "agency_group": "CAL FIRE",
-    "burn_type": "Hand Pile",
-    "acres": 2.0,
-    "piles": null,
-    "status": "Approved",
-    "planned_on": "2026-12-16T16:10:00-08:00",
-    "approved_on": "2026-12-19T12:33:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -121.835733,
      40.792754
     ]
@@ -536,6 +490,52 @@
     "status": "Approved",
     "planned_on": "2026-12-18T13:46:00-08:00",
     "approved_on": "2026-12-18T13:51:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.841017,
+     39.806578
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193082216",
+    "name": "18",
+    "burn_date": "2026-12-21",
+    "agency": "Terra Fuego",
+    "agency_group": "Private",
+    "burn_type": "Machine Pile",
+    "acres": 3.5,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-20T11:50:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.83571,
+     39.79873
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193082217",
+    "name": "19",
+    "burn_date": "2026-12-21",
+    "agency": "Terra Fuego",
+    "agency_group": "Private",
+    "burn_type": "Machine Pile",
+    "acres": 14.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-20T11:50:00-08:00",
+    "approved_on": null
    }
   },
   {
@@ -635,21 +635,44 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -117.240024,
-     34.252289
+     -122.696755,
+     38.824324
     ]
    },
    "properties": {
-    "pfirs_id": "193078523",
-    "name": "General Fuel Reduction/Management",
+    "pfirs_id": "193082200",
+    "name": "Gifford Springs",
     "burn_date": "2026-12-21",
     "agency": "CAL FIRE",
     "agency_group": "CAL FIRE",
     "burn_type": "Hand Pile",
-    "acres": 0.5,
+    "acres": 0.25,
     "piles": null,
     "status": "Pre-Planned",
-    "planned_on": "2026-12-16T12:47:00-08:00",
+    "planned_on": "2026-12-20T11:22:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.535497,
+     37.185417
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193082127",
+    "name": "Hobbs Road",
+    "burn_date": "2026-12-21",
+    "agency": "California State Parks",
+    "agency_group": "CA Parks",
+    "burn_type": "Hand Pile",
+    "acres": null,
+    "piles": 150.0,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-20T07:04:00-08:00",
     "approved_on": null
    }
   },
@@ -719,6 +742,29 @@
     "piles": null,
     "status": "Pre-Planned",
     "planned_on": "2026-12-18T15:45:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.236202,
+     38.888078
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193082152",
+    "name": "McClosky Fuel Reduction",
+    "burn_date": "2026-12-21",
+    "agency": "CAL FIRE",
+    "agency_group": "CAL FIRE",
+    "burn_type": "Hand Pile",
+    "acres": 0.1,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-20T09:05:00-08:00",
     "approved_on": null
    }
   },
@@ -835,6 +881,29 @@
     "status": "Approved",
     "planned_on": "2026-12-13T20:06:00-08:00",
     "approved_on": "2026-12-18T09:11:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.252769,
+     38.900449
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193082171",
+    "name": "Rumsey Buffer Fuels Management Piles",
+    "burn_date": "2026-12-21",
+    "agency": "CAL FIRE",
+    "agency_group": "CAL FIRE",
+    "burn_type": "Hand Pile",
+    "acres": 0.1,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-20T10:33:00-08:00",
+    "approved_on": null
    }
   },
   {
@@ -972,6 +1041,29 @@
     "piles": null,
     "status": "Pre-Planned",
     "planned_on": "2026-12-16T14:15:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.696755,
+     38.824324
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193082201",
+    "name": "Gifford Springs",
+    "burn_date": "2026-12-22",
+    "agency": "CAL FIRE",
+    "agency_group": "CAL FIRE",
+    "burn_type": "Hand Pile",
+    "acres": 0.25,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-20T11:22:00-08:00",
     "approved_on": null
    }
   },
@@ -1118,6 +1210,29 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -121.10908,
+     39.300353
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193082150",
+    "name": "Reader Ranch  Unit 1",
+    "burn_date": "2026-12-22",
+    "agency": "Wildland Corporation",
+    "agency_group": "Private",
+    "burn_type": "Hand Pile",
+    "acres": 7.5,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-20T09:03:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -121.112248,
      39.309402
     ]
@@ -1134,6 +1249,29 @@
     "status": "Approved",
     "planned_on": "2026-12-13T20:06:00-08:00",
     "approved_on": "2026-12-18T09:12:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.112248,
+     39.309402
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193082158",
+    "name": "Reader ranch Uint 2",
+    "burn_date": "2026-12-22",
+    "agency": "Wildland Corporation",
+    "agency_group": "Private",
+    "burn_type": "Hand Pile",
+    "acres": 4.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-20T09:07:00-08:00",
+    "approved_on": null
    }
   },
   {
@@ -1248,6 +1386,29 @@
     "piles": null,
     "status": "Pre-Planned",
     "planned_on": "2026-12-16T14:15:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.696755,
+     38.824324
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193082202",
+    "name": "Gifford Springs",
+    "burn_date": "2026-12-23",
+    "agency": "CAL FIRE",
+    "agency_group": "CAL FIRE",
+    "burn_type": "Hand Pile",
+    "acres": 0.25,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-20T11:22:00-08:00",
     "approved_on": null
    }
   },
