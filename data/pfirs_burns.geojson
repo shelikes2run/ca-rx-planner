@@ -5,7 +5,7 @@
   "source_url": "https://ssl.arb.ca.gov/pfirs/index.php?submit=Map+Page",
   "date_begin": "2026-12-19",
   "date_end": "2026-12-27",
-  "count": 68,
+  "count": 70,
   "note": "Planned and approved ignitions as published by PFIRS. Status can change through the day; confirm in PFIRS."
  },
  "features": [
@@ -510,9 +510,9 @@
     "burn_type": "Machine Pile",
     "acres": 3.5,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-20T11:50:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-20T13:08:00-08:00"
    }
   },
   {
@@ -533,9 +533,55 @@
     "burn_type": "Machine Pile",
     "acres": 14.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-20T11:50:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-20T13:01:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.486467,
+     37.203351
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193082256",
+    "name": "2026-Lark Piles RX Unit 1",
+    "burn_date": "2026-12-21",
+    "agency": "UC Cooperative Extension",
+    "agency_group": "Local Non-Fire",
+    "burn_type": "Hand Pile",
+    "acres": 50.0,
+    "piles": null,
+    "status": "Approved",
+    "planned_on": "2026-12-20T13:20:00-08:00",
+    "approved_on": "2026-12-20T13:20:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.485902,
+     37.202421
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193082262",
+    "name": "2026-Lark Piles RX Unit 2",
+    "burn_date": "2026-12-21",
+    "agency": "UC Cooperative Extension",
+    "agency_group": "Local Non-Fire",
+    "burn_type": "Hand Pile",
+    "acres": 70.0,
+    "piles": null,
+    "status": "Approved",
+    "planned_on": "2026-12-20T13:20:00-08:00",
+    "approved_on": "2026-12-20T13:20:00-08:00"
    }
   },
   {
@@ -763,9 +809,9 @@
     "burn_type": "Hand Pile",
     "acres": 0.1,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-20T09:05:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-20T12:14:00-08:00"
    }
   },
   {
@@ -901,9 +947,9 @@
     "burn_type": "Hand Pile",
     "acres": 0.1,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-20T10:33:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-20T12:13:00-08:00"
    }
   },
   {
@@ -970,9 +1016,9 @@
     "burn_type": "Landing Pile",
     "acres": null,
     "piles": 3.0,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-04T16:06:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-20T12:48:00-08:00"
    }
   },
   {
