@@ -487,7 +487,7 @@
     "burn_type": "Hand Pile",
     "acres": 10.0,
     "piles": null,
-    "status": "Patrol",
+    "status": "Completed",
     "planned_on": "2026-12-17T12:22:00-08:00",
     "approved_on": "2026-12-17T16:09:00-08:00"
    }
@@ -648,7 +648,7 @@
     "burn_type": "Hand Pile",
     "acres": 0.5,
     "piles": null,
-    "status": "Patrol",
+    "status": "Completed",
     "planned_on": "2026-12-16T12:47:00-08:00",
     "approved_on": "2026-12-18T11:24:00-08:00"
    }
@@ -809,7 +809,7 @@
     "burn_type": "Hand Pile",
     "acres": 10.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Patrol",
     "planned_on": "2026-12-17T12:22:00-08:00",
     "approved_on": "2026-12-17T16:10:00-08:00"
    }
@@ -1062,9 +1062,9 @@
     "burn_type": "Hand Pile",
     "acres": 1.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-17T06:55:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-19T15:28:00-08:00"
    }
   },
   {
@@ -1223,9 +1223,9 @@
     "burn_type": "Hand Pile",
     "acres": 2.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-16T13:00:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-19T15:11:00-08:00"
    }
   },
   {
