@@ -5,7 +5,7 @@
   "source_url": "https://ssl.arb.ca.gov/pfirs/index.php?submit=Map+Page",
   "date_begin": "2026-12-20",
   "date_end": "2026-12-28",
-  "count": 72,
+  "count": 71,
   "note": "Planned and approved ignitions as published by PFIRS. Status can change through the day; confirm in PFIRS."
  },
  "features": [
@@ -279,8 +279,8 @@
     "agency_group": "Private",
     "burn_type": "Hand Pile",
     "acres": null,
-    "piles": 15.0,
-    "status": "Approved",
+    "piles": 12.0,
+    "status": "Completed",
     "planned_on": "2026-12-18T16:32:00-08:00",
     "approved_on": "2026-12-21T06:38:00-08:00"
    }
@@ -395,9 +395,9 @@
     "burn_type": "Hand Pile",
     "acres": 0.25,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-20T11:22:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-21T17:30:00-08:00"
    }
   },
   {
@@ -441,7 +441,7 @@
     "burn_type": "Hand Pile",
     "acres": null,
     "piles": 30.0,
-    "status": "Active",
+    "status": "Completed",
     "planned_on": "2026-12-16T08:38:00-08:00",
     "approved_on": "2026-12-21T06:39:00-08:00"
    }
@@ -508,9 +508,9 @@
     "agency": "CAL FIRE",
     "agency_group": "CAL FIRE",
     "burn_type": "Hand Pile",
-    "acres": 0.1,
+    "acres": 0.2,
     "piles": null,
-    "status": "Approved",
+    "status": "Completed",
     "planned_on": "2026-12-20T09:05:00-08:00",
     "approved_on": "2026-12-20T12:14:00-08:00"
    }
@@ -612,29 +612,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -121.10908,
-     39.300353
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193046415",
-    "name": "Reader Ranch  Unit 1",
-    "burn_date": "2026-12-21",
-    "agency": "Wildland Corporation",
-    "agency_group": "Private",
-    "burn_type": "Hand Pile",
-    "acres": 7.5,
-    "piles": null,
-    "status": "Approved",
-    "planned_on": "2026-12-13T20:06:00-08:00",
-    "approved_on": "2026-12-18T09:09:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -121.112248,
      39.309402
     ]
@@ -646,34 +623,11 @@
     "agency": "Wildland Corporation",
     "agency_group": "Private",
     "burn_type": "Hand Pile",
-    "acres": 4.0,
+    "acres": 1.0,
     "piles": null,
-    "status": "Active",
+    "status": "Patrol",
     "planned_on": "2026-12-13T20:06:00-08:00",
     "approved_on": "2026-12-18T09:11:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -122.252769,
-     38.900449
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193082171",
-    "name": "Rumsey Buffer Fuels Management Piles",
-    "burn_date": "2026-12-21",
-    "agency": "CAL FIRE",
-    "agency_group": "CAL FIRE",
-    "burn_type": "Hand Pile",
-    "acres": 0.1,
-    "piles": null,
-    "status": "Approved",
-    "planned_on": "2026-12-20T10:33:00-08:00",
-    "approved_on": "2026-12-20T12:13:00-08:00"
    }
   },
   {
@@ -924,9 +878,9 @@
     "burn_type": "Hand Pile",
     "acres": 0.25,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-20T11:22:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-21T17:27:00-08:00"
    }
   },
   {
@@ -993,9 +947,9 @@
     "burn_type": "Machine Pile",
     "acres": 10.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-18T07:28:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-21T15:58:00-08:00"
    }
   },
   {
@@ -1016,9 +970,9 @@
     "burn_type": "Hand Pile",
     "acres": 6.0,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-18T15:45:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-21T15:31:00-08:00"
    }
   },
   {
@@ -1042,6 +996,29 @@
     "status": "Approved",
     "planned_on": "2026-12-16T13:00:00-08:00",
     "approved_on": "2026-12-21T07:30:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.710665,
+     38.944264
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193082814",
+    "name": "MosquitoEFRT Contract Operations",
+    "burn_date": "2026-12-22",
+    "agency": "Red Mtn. Resource LLC",
+    "agency_group": "Private",
+    "burn_type": "Machine Pile",
+    "acres": 20.0,
+    "piles": null,
+    "status": "Approved",
+    "planned_on": "2026-12-21T15:14:00-08:00",
+    "approved_on": "2026-12-21T15:46:00-08:00"
    }
   },
   {
@@ -1177,9 +1154,9 @@
     "burn_type": "Hand Pile",
     "acres": 0.25,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-18T11:59:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-21T15:36:00-08:00"
    }
   },
   {
@@ -1338,9 +1315,9 @@
     "burn_type": "Hand Pile",
     "acres": 0.25,
     "piles": null,
-    "status": "Pre-Planned",
+    "status": "Approved",
     "planned_on": "2026-12-20T11:22:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-21T17:56:00-08:00"
    }
   },
   {
