@@ -5,7 +5,7 @@
   "source_url": "https://ssl.arb.ca.gov/pfirs/index.php?submit=Map+Page",
   "date_begin": "2026-12-22",
   "date_end": "2026-12-30",
-  "count": 77,
+  "count": 82,
   "note": "Planned and approved ignitions as published by PFIRS. Status can change through the day; confirm in PFIRS."
  },
  "features": [
@@ -27,7 +27,7 @@
     "burn_type": "Hand Pile",
     "acres": 10.0,
     "piles": null,
-    "status": "Patrol",
+    "status": "Completed",
     "planned_on": "2026-12-21T11:11:00-08:00",
     "approved_on": "2026-12-21T11:46:00-08:00"
    }
@@ -232,9 +232,9 @@
     "agency": "Private Landowner",
     "agency_group": "Private",
     "burn_type": "Machine Pile",
-    "acres": 10.0,
+    "acres": 3.0,
     "piles": null,
-    "status": "Active",
+    "status": "Patrol",
     "planned_on": "2026-12-18T07:28:00-08:00",
     "approved_on": "2026-12-21T15:58:00-08:00"
    }
@@ -763,7 +763,7 @@
     "burn_type": "Hand Pile",
     "acres": 10.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Active",
     "planned_on": "2026-12-21T11:11:00-08:00",
     "approved_on": "2026-12-21T13:15:00-08:00"
    }
@@ -809,7 +809,7 @@
     "burn_type": "Hand Pile",
     "acres": 10.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Active",
     "planned_on": "2026-12-21T09:23:00-08:00",
     "approved_on": "2026-12-22T13:37:00-08:00"
    }
@@ -832,7 +832,7 @@
     "burn_type": "Underburn",
     "acres": 7.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Active",
     "planned_on": "2026-12-22T12:40:00-08:00",
     "approved_on": "2026-12-22T13:38:00-08:00"
    }
@@ -970,9 +970,9 @@
     "burn_type": "Hand Pile",
     "acres": null,
     "piles": 30.0,
-    "status": "Pre-Planned",
+    "status": "Active",
     "planned_on": "2026-12-16T08:38:00-08:00",
-    "approved_on": null
+    "approved_on": "2026-12-23T07:29:00-08:00"
    }
   },
   {
@@ -980,22 +980,22 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -122.255353,
-     37.092289
+     -121.241009,
+     40.303146
     ]
    },
    "properties": {
-    "pfirs_id": "193080786",
-    "name": "Last Chance Pile Unit",
+    "pfirs_id": "193083570",
+    "name": "Mill",
     "burn_date": "2026-12-23",
-    "agency": "Private Landowner",
+    "agency": "Collins Pine Company",
     "agency_group": "Private",
-    "burn_type": "Machine Pile",
-    "acres": 10.0,
+    "burn_type": "Hand Pile",
+    "acres": 0.5,
     "piles": null,
     "status": "Approved",
-    "planned_on": "2026-12-18T07:28:00-08:00",
-    "approved_on": "2026-12-22T14:56:00-08:00"
+    "planned_on": "2026-12-23T08:37:00-08:00",
+    "approved_on": "2026-12-23T10:15:00-08:00"
    }
   },
   {
@@ -1100,6 +1100,29 @@
     ]
    },
    "properties": {
+    "pfirs_id": "193083553",
+    "name": "Usal Redwood SMP 22-55 Piles",
+    "burn_date": "2026-12-23",
+    "agency": "Private Landowner",
+    "agency_group": "Private",
+    "burn_type": "Machine Pile",
+    "acres": 10.0,
+    "piles": null,
+    "status": "Approved",
+    "planned_on": "2026-12-23T08:24:00-08:00",
+    "approved_on": "2026-12-23T08:37:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.814,
+     39.879
+    ]
+   },
+   "properties": {
     "pfirs_id": "193083089",
     "name": "Usal Redwood SMP 22-55 Piles",
     "burn_date": "2026-12-23",
@@ -1134,6 +1157,29 @@
     "status": "Approved",
     "planned_on": "2026-12-21T11:11:00-08:00",
     "approved_on": "2026-12-21T13:42:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.814,
+     39.879
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193083554",
+    "name": "Usal Redwood SMP 22-55 Piles",
+    "burn_date": "2026-12-24",
+    "agency": "Private Landowner",
+    "agency_group": "Private",
+    "burn_type": "Machine Pile",
+    "acres": 10.0,
+    "piles": null,
+    "status": "Approved",
+    "planned_on": "2026-12-23T08:24:00-08:00",
+    "approved_on": "2026-12-23T08:37:00-08:00"
    }
   },
   {
@@ -1248,6 +1294,29 @@
     "piles": null,
     "status": "Pre-Planned",
     "planned_on": "2026-12-22T13:38:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.255353,
+     37.092289
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193083506",
+    "name": "Last Chance Pile Unit",
+    "burn_date": "2026-12-28",
+    "agency": "Private Landowner",
+    "agency_group": "Private",
+    "burn_type": "Machine Pile",
+    "acres": 5.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-23T06:48:00-08:00",
     "approved_on": null
    }
   },
@@ -1463,6 +1532,29 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -122.255353,
+     37.092289
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193083507",
+    "name": "Last Chance Pile Unit",
+    "burn_date": "2026-12-29",
+    "agency": "Private Landowner",
+    "agency_group": "Private",
+    "burn_type": "Machine Pile",
+    "acres": 5.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-23T06:48:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -121.699127,
      39.862088
     ]
@@ -1662,6 +1754,29 @@
     "piles": null,
     "status": "Pre-Planned",
     "planned_on": "2026-12-22T13:38:00-08:00",
+    "approved_on": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.255353,
+     37.092289
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193083508",
+    "name": "Last Chance Pile Unit",
+    "burn_date": "2026-12-30",
+    "agency": "Private Landowner",
+    "agency_group": "Private",
+    "burn_type": "Machine Pile",
+    "acres": 5.0,
+    "piles": null,
+    "status": "Pre-Planned",
+    "planned_on": "2026-12-23T06:48:00-08:00",
     "approved_on": null
    }
   },
