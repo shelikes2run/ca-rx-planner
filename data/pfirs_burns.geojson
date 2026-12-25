@@ -5,7 +5,7 @@
   "source_url": "https://ssl.arb.ca.gov/pfirs/index.php?submit=Map+Page",
   "date_begin": "2026-12-23",
   "date_end": "2026-12-31",
-  "count": 65,
+  "count": 64,
   "note": "Planned and approved ignitions as published by PFIRS. Status can change through the day; confirm in PFIRS."
  },
  "features": [
@@ -27,7 +27,7 @@
     "burn_type": "Hand Pile",
     "acres": 10.0,
     "piles": null,
-    "status": "Patrol",
+    "status": "Completed",
     "planned_on": "2026-12-21T11:11:00-08:00",
     "approved_on": "2026-12-21T13:15:00-08:00"
    }
@@ -393,9 +393,9 @@
     "agency": "CAL FIRE",
     "agency_group": "CAL FIRE",
     "burn_type": "Hand Pile",
-    "acres": 10.0,
+    "acres": 3.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Completed",
     "planned_on": "2026-12-21T11:11:00-08:00",
     "approved_on": "2026-12-21T13:42:00-08:00"
    }
@@ -444,29 +444,6 @@
     "status": "Approved",
     "planned_on": "2026-12-23T08:24:00-08:00",
     "approved_on": "2026-12-23T08:37:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -121.78989,
-     40.342818
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193082625",
-    "name": "4A",
-    "burn_date": "2026-12-26",
-    "agency": "CAL FIRE",
-    "agency_group": "CAL FIRE",
-    "burn_type": "Hand Pile",
-    "acres": 10.0,
-    "piles": null,
-    "status": "Approved",
-    "planned_on": "2026-12-21T11:11:00-08:00",
-    "approved_on": "2026-12-21T13:44:00-08:00"
    }
   },
   {
