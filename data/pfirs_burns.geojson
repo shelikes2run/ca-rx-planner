@@ -3,80 +3,10 @@
  "metadata": {
   "source": "CARB PFIRS public map page",
   "source_url": "https://ssl.arb.ca.gov/pfirs/index.php?submit=Map+Page",
-  "date_begin": "2026-12-24",
-  "date_end": "2027-01-01",
-  "count": 3,
+  "date_begin": "2026-12-25",
+  "date_end": "2027-01-02",
+  "count": 0,
   "note": "Planned and approved ignitions as published by PFIRS. Status can change through the day; confirm in PFIRS."
  },
- "features": [
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -121.78989,
-     40.342818
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193082624",
-    "name": "4A",
-    "burn_date": "2026-12-24",
-    "agency": "CAL FIRE",
-    "agency_group": "CAL FIRE",
-    "burn_type": "Hand Pile",
-    "acres": 3.0,
-    "piles": null,
-    "status": "Completed",
-    "planned_on": "2026-12-21T11:11:00-08:00",
-    "approved_on": "2026-12-21T13:42:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -121.806001,
-     40.724701
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193083668",
-    "name": "King Aurther",
-    "burn_date": "2026-12-24",
-    "agency": "FWS Forestry LLC",
-    "agency_group": "Private",
-    "burn_type": "Machine Pile",
-    "acres": 9.0,
-    "piles": null,
-    "status": "Active",
-    "planned_on": "2026-12-23T11:59:00-08:00",
-    "approved_on": "2026-12-23T16:01:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -123.814,
-     39.879
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193083554",
-    "name": "Usal Redwood SMP 22-55 Piles",
-    "burn_date": "2026-12-24",
-    "agency": "Private Landowner",
-    "agency_group": "Private",
-    "burn_type": "Machine Pile",
-    "acres": 10.0,
-    "piles": null,
-    "status": "Approved",
-    "planned_on": "2026-12-23T08:24:00-08:00",
-    "approved_on": "2026-12-23T08:37:00-08:00"
-   }
-  }
- ]
+ "features": []
 }
