@@ -3,10 +3,34 @@
  "metadata": {
   "source": "CARB PFIRS public map page",
   "source_url": "https://ssl.arb.ca.gov/pfirs/index.php?submit=Map+Page",
-  "date_begin": "2026-12-25",
-  "date_end": "2027-01-02",
-  "count": 0,
+  "date_begin": "2026-12-26",
+  "date_end": "2027-01-03",
+  "count": 1,
   "note": "Planned and approved ignitions as published by PFIRS. Status can change through the day; confirm in PFIRS."
  },
- "features": []
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -116.623489,
+     33.617264
+    ]
+   },
+   "properties": {
+    "pfirs_id": "193082459",
+    "name": "Administrative Site - Kenworthy",
+    "burn_date": "2026-12-26",
+    "agency": "US Forest Service",
+    "agency_group": "USFS",
+    "burn_type": "Hand Pile",
+    "acres": 10.0,
+    "piles": null,
+    "status": "Completed",
+    "planned_on": "2026-12-21T09:23:00-08:00",
+    "approved_on": "2026-12-22T13:37:00-08:00"
+   }
+  }
+ ]
 }
