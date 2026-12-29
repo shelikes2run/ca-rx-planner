@@ -48,9 +48,9 @@
     "agency": "California State Parks",
     "agency_group": "CA Parks",
     "burn_type": "Hand Pile",
-    "acres": 1.0,
+    "acres": 0.2,
     "piles": null,
-    "status": "Approved",
+    "status": "Completed",
     "planned_on": "2026-12-17T17:56:00-08:00",
     "approved_on": "2026-12-28T08:19:00-08:00"
    }
@@ -209,9 +209,9 @@
     "agency": "Private Landowner",
     "agency_group": "Private",
     "burn_type": "Machine Pile",
-    "acres": 5.0,
+    "acres": 2.0,
     "piles": null,
-    "status": "Active",
+    "status": "Completed",
     "planned_on": "2026-12-23T06:48:00-08:00",
     "approved_on": "2026-12-28T08:04:00-08:00"
    }
