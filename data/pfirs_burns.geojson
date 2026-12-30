@@ -5,33 +5,10 @@
   "source_url": "https://ssl.arb.ca.gov/pfirs/index.php?submit=Map+Page",
   "date_begin": "2026-12-29",
   "date_end": "2027-01-06",
-  "count": 19,
+  "count": 17,
   "note": "Planned and approved ignitions as published by PFIRS. Status can change through the day; confirm in PFIRS."
  },
  "features": [
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -121.78989,
-     40.342818
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193082627",
-    "name": "4A",
-    "burn_date": "2026-12-29",
-    "agency": "CAL FIRE",
-    "agency_group": "CAL FIRE",
-    "burn_type": "Hand Pile",
-    "acres": 10.0,
-    "piles": null,
-    "status": "Approved",
-    "planned_on": "2026-12-21T11:11:00-08:00",
-    "approved_on": "2026-12-28T08:34:00-08:00"
-   }
-  },
   {
    "type": "Feature",
    "geometry": {
@@ -140,9 +117,9 @@
     "agency": "California State Parks",
     "agency_group": "CA Parks",
     "burn_type": "Hand Pile",
-    "acres": 0.2,
+    "acres": 0.1,
     "piles": null,
-    "status": "Approved",
+    "status": "Completed",
     "planned_on": "2026-12-24T07:21:00-08:00",
     "approved_on": "2026-12-28T17:12:00-08:00"
    }
@@ -168,29 +145,6 @@
     "status": "Approved",
     "planned_on": "2026-12-28T17:38:00-08:00",
     "approved_on": "2026-12-29T07:34:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -122.471692,
-     40.257823
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193084210",
-    "name": "Hwy 36W Phase 2- Pile",
-    "burn_date": "2026-12-29",
-    "agency": "CAL FIRE",
-    "agency_group": "CAL FIRE",
-    "burn_type": "Hand Pile",
-    "acres": 2.0,
-    "piles": null,
-    "status": "Approved",
-    "planned_on": "2026-12-27T09:30:00-08:00",
-    "approved_on": "2026-12-28T08:35:00-08:00"
    }
   },
   {
@@ -301,9 +255,9 @@
     "agency": "US Forest Service",
     "agency_group": "USFS",
     "burn_type": "Hand Pile",
-    "acres": 86.0,
+    "acres": 20.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Patrol",
     "planned_on": "2026-12-28T11:20:00-08:00",
     "approved_on": "2026-12-28T17:57:00-08:00"
    }
