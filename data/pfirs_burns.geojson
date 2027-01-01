@@ -211,7 +211,7 @@
     "burn_type": "Landing Pile",
     "acres": null,
     "piles": 9.0,
-    "status": "Approved",
+    "status": "Completed",
     "planned_on": "2026-12-17T09:33:00-08:00",
     "approved_on": "2026-12-31T06:16:00-08:00"
    }
@@ -234,7 +234,7 @@
     "burn_type": "Landing Pile",
     "acres": null,
     "piles": 5.0,
-    "status": "Approved",
+    "status": "Completed",
     "planned_on": "2026-12-17T09:33:00-08:00",
     "approved_on": "2026-12-31T06:13:00-08:00"
    }
