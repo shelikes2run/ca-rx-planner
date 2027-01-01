@@ -5,7 +5,7 @@
   "source_url": "https://ssl.arb.ca.gov/pfirs/index.php?submit=Map+Page",
   "date_begin": "2026-12-30",
   "date_end": "2027-01-07",
-  "count": 13,
+  "count": 12,
   "note": "Planned and approved ignitions as published by PFIRS. Status can change through the day; confirm in PFIRS."
  },
  "features": [
@@ -73,7 +73,7 @@
     "burn_type": "Machine Pile",
     "acres": 0.2,
     "piles": null,
-    "status": "Approved",
+    "status": "Completed",
     "planned_on": "2026-12-28T17:38:00-08:00",
     "approved_on": "2026-12-29T09:46:00-08:00"
    }
@@ -96,7 +96,7 @@
     "burn_type": "Hand Pile",
     "acres": 1.0,
     "piles": null,
-    "status": "Approved",
+    "status": "Completed",
     "planned_on": "2026-12-28T17:38:00-08:00",
     "approved_on": "2026-12-29T07:53:00-08:00"
    }
@@ -191,29 +191,6 @@
     "status": "Approved",
     "planned_on": "2026-12-14T07:53:00-08:00",
     "approved_on": "2026-12-29T13:27:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -122.737949,
-     38.029792
-    ]
-   },
-   "properties": {
-    "pfirs_id": "193079010",
-    "name": "Samuel P. Taylor Air Curtain Burner",
-    "burn_date": "2026-12-30",
-    "agency": "California State Parks",
-    "agency_group": "CA Parks",
-    "burn_type": "Hand Pile",
-    "acres": null,
-    "piles": 5.0,
-    "status": "Approved",
-    "planned_on": "2026-12-16T17:03:00-08:00",
-    "approved_on": "2026-12-30T06:58:00-08:00"
    }
   },
   {
